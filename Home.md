@@ -20,40 +20,60 @@
 * X-API-ID (aka ENTITY-ID)
 * X-API-KEY
 
-## Admin
+### Common
 
-## Org
+#### Create
 
-## Node
+    /entity/create
 
-/entity/new
+Creates the entity
 
-Creates a new entity
+#### Rotate key
 
-/entity/:id/public/*
+    /entity/:id/rotate-key
+
+Changes the API authentication key
+
+#### Public
+
+    /entity/:id/public/*
 
 Publicly available entity document storage
 
  * all authenticated entities can read
  * authenticated owner can read and write
 
-/entity/:id/private/*
+#### Private
+
+    /entity/:id/private/*
 
 Private document storage
 
  * only authenticated owner can read and write
 
-/entity/:id/incoming
+#### Incoming
+
+    /entity/:id/incoming
 
 Queue for receiving documents from other entities (push)
 
  * all authenticated entities can write
  * only authenticated owner can read and write
 
-/entity/:id/outgoing
+#### Outgoing
+
+    /entity/:id/outgoing
 
 Queue for making available to other entities (pull)
 
  * authenticated and authorized admins can read
  * only authenticated owner can read and write
 
+## Entities
+
+* admin
+* root
+* org
+* ca
+* node
+* pairing-key
