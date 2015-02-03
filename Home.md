@@ -36,7 +36,7 @@ Changes the API authentication key
 
 #### Public
 
-    /entity/:id/public/*
+    /entity/:id/public/:name/(count/list/create/update/delete)
 
 Publicly available entity document storage
 
@@ -45,7 +45,7 @@ Publicly available entity document storage
 
 #### Private
 
-    /entity/:id/private/*
+    /entity/:id/private/:name/(count/list/create/update/delete)
 
 Private document storage
 
@@ -53,7 +53,7 @@ Private document storage
 
 #### Incoming
 
-    /entity/:id/incoming
+    /entity/:id/incoming/:queue/(count/pop/push)
 
 Queue for receiving documents from other entities (push)
 
@@ -62,7 +62,7 @@ Queue for receiving documents from other entities (push)
 
 #### Outgoing
 
-    /entity/:id/outgoing
+    /entity/:id/outgoing/:queue/(count/pop/push)
 
 Queue for making available to other entities (pull)
 
